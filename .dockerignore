@@ -1,0 +1,9 @@
+.git
+target
+**/target
+node_modules
+**/node_modules
+frontend/public/build
+frontend/dist
+render-wasm/pkg
+
